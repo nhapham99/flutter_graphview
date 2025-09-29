@@ -1,10 +1,6 @@
 import 'dart:math';
 
-import 'package:d3_force_flutter/src/helpers/accessor.dart';
-import 'package:d3_force_flutter/src/helpers/jiggle.dart';
-import 'package:d3_force_flutter/src/helpers/lcg.dart';
-import 'package:d3_force_flutter/src/interfaces/force.dart';
-import 'package:d3_force_flutter/src/models/node.dart';
+import '../../flutter_graphview.dart';
 
 class Edge<N extends Node> {
   Edge({

@@ -1,4 +1,4 @@
-library d3_force_flutter;
+library flutter_graphview;
 
 export 'src/helpers/accessor.dart';
 export 'src/helpers/jiggle.dart';

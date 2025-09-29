@@ -1,12 +1,8 @@
 import 'dart:math';
 
-import 'package:d3_force_flutter/src/helpers/jiggle.dart';
 import 'package:d3_quadtree_flutter/d3_quadtree_flutter.dart';
 
-import '../interfaces/force.dart';
-import '../helpers/accessor.dart';
-import '../helpers/lcg.dart';
-import 'node.dart';
+import '../../flutter_graphview.dart';
 
 class Collide<N extends Node> implements IForce<N> {
   Collide({
@@ -97,10 +93,8 @@ class Collide<N extends Node> implements IForce<N> {
       quad.r = _radii[quad.point.index!];
       return quad.r != 0;
     } else {
-      if (quad is IInternalNode<N> && quad.nodes != null) {
-        for (final q in quad.nodes!) {
-          quad.r = max(quad.r ?? 0, q?.r ?? 0);
-        }
+      for (final node in [...?(quad as IInternalNode<N>?)?.nodes]) {
+        quad!.r = max(quad.r ?? 0, node?.r ?? 0);
       }
     }
     return false;

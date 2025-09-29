@@ -1,8 +1,8 @@
 import 'dart:math';
 
 import 'helpers/lcg.dart';
-import 'models/node.dart';
 import 'interfaces/force.dart';
+import 'models/node.dart';
 
 class ForceSimulation<N extends Node> {
   ForceSimulation({

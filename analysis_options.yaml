@@ -4,6 +4,8 @@ linter:
   rules:
 
 analyzer:
+  errors:
+    always_use_package_imports: ignore
   exclude:
     - lib/generated_plugin_registrant.dart
     - lib/router.gr.dart

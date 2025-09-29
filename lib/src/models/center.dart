@@ -1,7 +1,6 @@
 // ignore_for_file: public_member_api_docs, avoid_setters_without_getters
 
-import 'package:d3_force_flutter/src/interfaces/force.dart';
-import 'package:d3_force_flutter/src/models/node.dart';
+import '../../flutter_graphview.dart';
 
 class Center<N extends Node> implements IForce<N> {
   Center(

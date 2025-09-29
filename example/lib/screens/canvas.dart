@@ -6,7 +6,7 @@ import 'package:example/widgets/simulation_canvas.dart';
 import 'package:example/widgets/simulation_canvas_object.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:d3_force_flutter/d3_force_flutter.dart' as f;
+import 'package:flutter_graphview/flutter_graphview.dart' as f;
 
 class CanvasScreen extends StatefulWidget {
   const CanvasScreen({Key? key}) : super(key: key);
@@ -625,7 +625,8 @@ class _CanvasScreenState extends State<CanvasScreen>
       ..nodes = nodeMap.values.toList()
       ..setForce('collide', f.Collide(radius: 20))
       ..setForce('manyBody', f.ManyBody(strength: -200))
-      ..setForce('edges', f.Edges(edges: edges, distance: 100))
+      ..setForce(
+          'edges', f.Edges(edges: edges, distance: 100) as f.IForce<f.Node>?)
       ..setForce('x', f.XPositioning(x: size.width / 2, strength: 0.02))
       ..setForce('y', f.YPositioning(y: size.height / 2, strength: 0.02))
       ..alphaDecay = 0.01

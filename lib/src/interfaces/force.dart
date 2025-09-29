@@ -1,6 +1,4 @@
-import 'package:d3_force_flutter/src/helpers/lcg.dart';
-
-import '../models/node.dart';
+import '../../flutter_graphview.dart';
 
 abstract class IForce<N extends Node> {
   IForce._();

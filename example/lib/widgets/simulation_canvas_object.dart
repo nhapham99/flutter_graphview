@@ -1,6 +1,6 @@
 import 'package:example/widgets/simulation_canvas.dart';
 import 'package:flutter/material.dart';
-import 'package:d3_force_flutter/d3_force_flutter.dart';
+import 'package:flutter_graphview/flutter_graphview.dart';
 
 class SimulationCanvasObject
     extends ParentDataWidget<SimulationCanvasParentData> {
